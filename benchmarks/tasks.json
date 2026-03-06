@@ -1,0 +1,102 @@
+[
+    {
+        "goal": "Deploy a web application to a Kubernetes cluster",
+        "ground_truth_plan": [
+            {"description": "Set up Kubernetes cluster", "expected_outcome": "Kubernetes cluster is running and accessible."},
+            {"description": "Containerize the application", "expected_outcome": "Application Docker image is built and pushed to a registry."},
+            {"description": "Write Kubernetes deployment and service manifests", "expected_outcome": "Valid Kubernetes YAML files for deployment and service exist."},
+            {"description": "Apply Kubernetes manifests", "expected_outcome": "Application deployed and exposed via Kubernetes service."},
+            {"description": "Verify application accessibility", "expected_outcome": "Web application is accessible via its external IP/hostname."}
+        ]
+    },
+    {
+        "goal": "Develop a secure user authentication system",
+        "ground_truth_plan": [
+            {"description": "Design database schema for users", "expected_outcome": "User table with email, password_hash, salt, etc., defined."},
+            {"description": "Implement user registration with password hashing", "expected_outcome": "New users can register securely with hashed passwords."},
+            {"description": "Implement user login and session management", "expected_outcome": "Users can log in and maintain authenticated sessions."},
+            {"description": "Add password reset functionality", "expected_outcome": "Users can securely reset forgotten passwords."},
+            {"description": "Implement role-based access control (RBAC)", "expected_outcome": "Different user roles have appropriate access permissions."}
+        ]
+    },
+    {
+        "goal": "Migrate a monolithic application to microservices",
+        "ground_truth_plan": [
+            {"description": "Analyze existing monolith and identify bounded contexts", "expected_outcome": "Clear boundaries for initial microservices identified."},
+            {"description": "Extract a small, independent service", "expected_outcome": "First microservice is independently runnable and testable."},
+            {"description": "Implement inter-service communication", "expected_outcome": "Microservices can communicate with each other securely."},
+            {"description": "Set up API Gateway for routing and authentication", "expected_outcome": "API Gateway handles requests and routes to appropriate services."},
+            {"description": "Deploy and monitor microservices independently", "expected_outcome": "Microservices are deployed, monitored, and scaled individually."}
+        ]
+    },
+    {
+        "goal": "Build a recommendation engine for an e-commerce platform",
+        "ground_truth_plan": [
+            {"description": "Collect and preprocess user interaction data (clicks, purchases)", "expected_outcome": "Clean, structured dataset of user interactions available."},
+            {"description": "Choose and implement a recommendation algorithm (e.g., collaborative filtering)", "expected_outcome": "Recommendation model can generate relevant suggestions."},
+            {"description": "Integrate recommendation engine with product catalog", "expected_outcome": "Recommendations are based on actual product data."},
+            {"description": "Develop API for serving recommendations", "expected_outcome": "Recommendation API returns suggestions based on user/product ID."},
+            {"description": "A/B test and iterate on recommendation quality", "expected_outcome": "Metrics show improved user engagement or conversion due to recommendations."}
+        ]
+    },
+    {
+        "goal": "Create an automated data pipeline for analytics",
+        "ground_truth_plan": [
+            {"description": "Identify data sources and define ingestion strategy", "expected_outcome": "Raw data can be ingested from all identified sources."},
+            {"description": "Implement data cleaning and transformation processes (ETL)", "expected_outcome": "Cleaned and transformed data is ready for analysis."},
+            {"description": "Choose and set up a data warehousing solution", "expected_outcome": "Data warehouse is configured and accessible."},
+            {"description": "Load processed data into data warehouse", "expected_outcome": "All processed data is available in the data warehouse."},
+            {"description": "Develop dashboards and reports for data visualization", "expected_outcome": "Analytics dashboards display key metrics and insights."}
+        ]
+    },
+    {
+        "goal": "Implement a real-time anomaly detection system",
+        "ground_truth_plan": [
+            {"description": "Define relevant metrics and data streams to monitor", "expected_outcome": "Key metrics are identified and real-time data feeds are established."},
+            {"description": "Select and train an anomaly detection model", "expected_outcome": "Model can accurately identify anomalies in historical data."},
+            {"description": "Integrate model into real-time data stream processing", "expected_outcome": "Model processes incoming data to detect anomalies instantly."},
+            {"description": "Implement alerting mechanism for detected anomalies", "expected_outcome": "Alerts are triggered and sent to relevant stakeholders on anomaly detection."},
+            {"description": "Set up feedback loop for model improvement", "expected_outcome": "System can incorporate feedback to refine anomaly detection over time."}
+        ]
+    },
+    {
+        "goal": "Optimize a PostgreSQL database for performance",
+        "ground_truth_plan": [
+            {"description": "Analyze current database performance metrics and queries", "expected_outcome": "Slow queries and performance bottlenecks identified."},
+            {"description": "Implement appropriate indexing strategies", "expected_outcome": "Queries are faster due to optimized indexes."},
+            {"description": "Tune PostgreSQL configuration parameters", "expected_outcome": "Database configuration is optimized for hardware and workload."},
+            {"description": "Regularly clean and vacuum database tables", "expected_outcome": "Database tables are free of bloat and performance degradation."},
+            {"description": "Implement connection pooling and statement caching", "expected_outcome": "Client applications connect efficiently and reuse resources."}
+        ]
+    },
+    {
+        "goal": "Build a CI/CD pipeline for a GitHub repository",
+        "ground_truth_plan": [
+            {"description": "Choose a CI/CD platform (e.g., GitHub Actions, GitLab CI, Jenkins)", "expected_outcome": "CI/CD platform is selected and configured with the repository."},
+            {"description": "Define build and test stages for the application", "expected_outcome": "Automated build and test jobs run on every code push."},
+            {"description": "Implement deployment stage to a staging environment", "expected_outcome": "Application is automatically deployed to staging after successful tests."},
+            {"description": "Add quality gates and approval steps", "expected_outcome": "Code quality checks pass and manual approval is required for production deployment."},
+            {"description": "Automate production deployment with rollback strategy", "expected_outcome": "Application can be deployed to production with a defined rollback plan."}
+        ]
+    },
+    {
+        "goal": "Create a chatbot for customer support",
+        "ground_truth_plan": [
+            {"description": "Identify common customer queries and intent", "expected_outcome": "List of common queries and their corresponding intents/responses."},
+            {"description": "Choose a chatbot framework/platform (e.g., Rasa, Google Dialogflow)", "expected_outcome": "Chatbot framework is selected and initialized."},
+            {"description": "Train natural language understanding (NLU) model", "expected_outcome": "Chatbot can accurately understand user intent from text."},
+            {"description": "Develop dialogue flows and responses", "expected_outcome": "Chatbot can hold coherent conversations and provide relevant answers."},
+            {"description": "Integrate chatbot with a messaging channel (e.g., Slack, website widget)", "expected_outcome": "Chatbot is accessible and functional on a chosen platform."}
+        ]
+    },
+    {
+        "goal": "Develop a distributed task queue system",
+        "ground_truth_plan": [
+            {"description": "Select a message broker (e.g., RabbitMQ, Kafka, Redis Streams)", "expected_outcome": "Message broker is set up and accessible."},
+            {"description": "Implement task producers to send jobs to the queue", "expected_outcome": "Applications can enqueue tasks with necessary payload."},
+            {"description": "Implement worker consumers to process tasks from the queue", "expected_outcome": "Worker processes can fetch and execute tasks reliably."},
+            {"description": "Add a mechanism for task result storage and retrieval", "expected_outcome": "Task results (status, output) can be stored and queried."},
+            {"description": "Implement fault tolerance and retry mechanisms", "expected_outcome": "System can recover from worker failures and retry transient tasks."}
+        ]
+    }
+]

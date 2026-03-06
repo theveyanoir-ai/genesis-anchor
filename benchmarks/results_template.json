@@ -1,0 +1,10 @@
+{
+    "timestamp": "",
+    "model_used": "",
+    "drift_detection_threshold": 0.4,
+    "benchmark_results": {},
+    "overall_summary": {
+        "avg_plan_quality": 0.0,
+        "total_drift_incidents": 0
+    }
+}
